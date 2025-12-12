@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { CartProvider } from './context/CartContext/CartProvider';
 import { AuthProvider } from './context/AuthContext/AuthProvider';
 import { ProtectedRoute } from './components/ProtectedRoute/ProtectedRoute';
-import { Nav } from './components/Nav/nav';
+import { Nav } from './components/Nav/Nav';
 import { ItemListContainer } from './components/ItemListContainer/ItemListContainer';
 import { ItemDetailContainer } from './components/ItemDetailContainer/ItemDetailContainer';
 import { Cart } from './components/Cart/Cart';
